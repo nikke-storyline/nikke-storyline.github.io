@@ -177,7 +177,7 @@
   }, {
     "thumbnail": "images/nikke-helm.webp",
     "release": "2022-11-10",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "헬름",
     "comment": "#이지스"
   }, {
@@ -206,7 +206,7 @@
   }, {
     "thumbnail": "images/nikke-laplace.webp",
     "release": "2022-11-24",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "라플라스",
     "comment": "#메티스"
   }, {
@@ -217,17 +217,17 @@
   }, {
     "thumbnail": "images/nikke-placeholder.webp",
     "release": "2022-12-08",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "루피 : 윈터 쇼퍼"
   }, {
     "thumbnail": "images/nikke-anne-miracle-fairy.webp",
     "release": "2022-12-08",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "앤 : 미라클 페어리"
   }, {
     "thumbnail": "images/nikke-neve.webp",
     "release": "2022-12-08",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "네베"
   }, {
     "thumbnail": "images/event-brand-new-year.webp",
@@ -238,7 +238,7 @@
   }, {
     "thumbnail": "images/nikke-modernia.webp",
     "release": "2022-12-29",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "모더니아",
     "comment": "#헬레틱"
   }, {
@@ -256,19 +256,19 @@
   }, {
     "thumbnail": "images/nikke-guilty.webp",
     "release": "2023-01-12",
-    "category": "BOND",
+    "category": "LIBERATION",
     "text": "길티",
     "comment": "#리얼카인드니스"
   }, {
     "thumbnail": "images/nikke-sin.webp",
     "release": "2023-01-12",
-    "category": "BOND",
+    "category": "LIBERATION",
     "text": "신",
     "comment": "#리얼카인드니스"
   }, {
     "thumbnail": "images/nikke-quency.webp",
     "release": "2023-01-12",
-    "category": "BOND",
+    "category": "LIBERATION",
     "text": "퀀시",
     "comment": "#리얼카인드니스"
   }, {
@@ -280,13 +280,13 @@
   }, {
     "thumbnail": "images/nikke-viper.webp",
     "release": "2023-01-12",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "바이퍼",
     "comment": "#이그조틱"
   }, {
     "thumbnail": "images/nikke-jackal.webp",
     "release": "2023-01-12",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "자칼",
     "comment": "#이그조틱"
   }, {
@@ -298,13 +298,13 @@
   }, {
     "thumbnail": "images/nikke-soda.webp",
     "release": "2023-02-02",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "소다",
     "comment": "#메이드포유"
   }, {
     "thumbnail": "images/nikke-cocoa.webp",
     "release": "2023-02-02",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "코코아",
     "comment": "#메이드포유"
   }, {
@@ -316,13 +316,13 @@
   }, {
     "thumbnail": "images/nikke-biscuit.webp",
     "release": "2023-03-16",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "비스킷",
     "comment": "#해피주"
   }, {
     "thumbnail": "images/nikke-nihilister.webp",
     "release": "2023-03-30",
-    "category": "BOND",
+    "category": "LIBERATION",
     "text": "니힐리스타",
     "comment": "#헬레틱"
   }, {
@@ -334,7 +334,7 @@
   }, {
     "thumbnail": "images/nikke-sakura.webp",
     "release": "2023-03-30",
-    "category": "BOND",
+    "category": "PICKUP",
     "text": "사쿠라",
     "comment": "#언더월드퀸"
   }, {
@@ -343,5 +343,53 @@
     "category": "EVENT",
     "text": "FULL FOOL DAY",
     "comment": "#만우절"
+  }, {
+    "thumbnail": "images/event-l-t-k-license-to-kill.webp",
+    "release": "2023-04-13",
+    "category": "EVENT",
+    "text": "L.T.K -LICENE TO KILL-",
+    "comment": "#시지패러리스"
+  }, {
+    "thumbnail": "images/nikke-d.webp",
+    "release": "2023-04-13",
+    "category": "PICKUP",
+    "text": "D",
+    "comment": "#시지패러리스"
+  }, {
+    "thumbnail": "images/event-over-zone.webp",
+    "release": "2023-04-27",
+    "category": "EVENT",
+    "text": "OVER ZONE",
+    "comment": "#갓데스 #오스왈드"
+  }, {
+    "thumbnail": "images/minigame-white-memory.webp",
+    "release": "2023-04-27",
+    "category": "MINIGAME",
+    "text": "WHITE MEMORY",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/nikke-dorothy.webp",
+    "release": "2023-04-27",
+    "category": "PICKUP",
+    "text": "도로시",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/nikke-rei.webp",
+    "release": "2023-04-27",
+    "category": "PICKUP",
+    "text": "라이",
+    "comment": "#스쿨서클"
+  }, {
+    "thumbnail": "images/chapter-21.webp",
+    "release": "2023-04-27",
+    "category": "CHAPTER.21",
+    "text": "거경",
+    "comment": "#카운터스 #에덴"
+  }, {
+    "thumbnail": "images/chapter-22.webp",
+    "release": "2023-04-27",
+    "category": "CHAPTER.22",
+    "text": "침략",
+    "comment": "#카운터스 #방주테러"
   }
 ]
