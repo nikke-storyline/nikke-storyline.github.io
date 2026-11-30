@@ -41,7 +41,7 @@
     "text": "감각",
     "comment": "#카운터스 #워드리스"
   }, {
-    "thumbnail": "images/nikke-placeholder.webp",
+    "thumbnail": "images/anonymous-man.webp",
     "release": "2022-11-04",
     "category": "BLABLA",
     "text": "세르반의 의뢰 I"
@@ -82,7 +82,7 @@
     "text": "랩칠리언의 의뢰 IV",
     "comment": "#랩칠리언"
   }, {
-    "thumbnail": "images/nikke-placeholder.webp",
+    "thumbnail": "images/anonymous-man.webp",
     "release": "2022-11-04",
     "category": "BLABLA",
     "text": "세르반의 의뢰 II"
@@ -99,7 +99,7 @@
     "text": "랩칠리언의 의뢰 V",
     "comment": "#랩칠리언"
   }, {
-    "thumbnail": "images/nikke-placeholder.webp",
+    "thumbnail": "images/anonymous-man.webp",
     "release": "2022-11-04",
     "category": "BLABLA",
     "text": "세르반의 의뢰 III"
@@ -140,7 +140,7 @@
     "text": "회귀",
     "comment": "#카운터스 #마리안 #갓데스"
   }, {
-    "thumbnail": "images/nikke-placeholder.webp",
+    "thumbnail": "images/anonymous-man.webp",
     "release": "2022-11-04",
     "category": "BLABLA",
     "text": "세르반의 의뢰 IV"
@@ -213,28 +213,32 @@
     "thumbnail": "images/event-miracle-snow.webp",
     "release": "2022-12-08",
     "category": "EVENT",
-    "text": "MIRACLE SNOW"
+    "text": "MIRACLE SNOW",
+    "comment": "#겨울"
   }, {
-    "thumbnail": "images/nikke-placeholder.webp",
+    "thumbnail": "images/nikke-luffy-winter-shopper.webp",
     "release": "2022-12-08",
     "category": "PICKUP",
-    "text": "루피 : 윈터 쇼퍼"
+    "text": "루피 : 윈터 쇼퍼",
+    "comment": "#달란트"
   }, {
-    "thumbnail": "images/nikke-anne-miracle-fairy.webp",
+    "thumbnail": "images/nikke-ann-miracle-fairy.webp",
     "release": "2022-12-08",
     "category": "PICKUP",
-    "text": "앤 : 미라클 페어리"
+    "text": "앤 : 미라클 페어리",
+    "comment": "#리콜릴리즈"
   }, {
     "thumbnail": "images/nikke-neve.webp",
     "release": "2022-12-08",
     "category": "PICKUP",
-    "text": "네베"
+    "text": "네베",
+    "comment": "#언리미티드"
   }, {
     "thumbnail": "images/event-brand-new-year.webp",
     "release": "2022-12-29",
     "category": "EVENT",
     "text": "BRAND NEW YEAR",
-    "comment": "#이지스"
+    "comment": "#신년 #이지스"
   }, {
     "thumbnail": "images/nikke-modernia.webp",
     "release": "2022-12-29",
@@ -294,7 +298,7 @@
     "release": "2023-02-02",
     "category": "EVENT",
     "text": "MAID IN VALENTINE",
-    "comment": "#메이드포유"
+    "comment": "#발렌타인 #메이드"
   }, {
     "thumbnail": "images/nikke-soda.webp",
     "release": "2023-02-02",
@@ -311,8 +315,7 @@
     "thumbnail": "images/event-bow-wow-paradise.webp",
     "release": "2023-03-16",
     "category": "EVENT",
-    "text": "BOW WOW PARADISE",
-    "comment": "#해피주"
+    "text": "BOW WOW PARADISE"
   }, {
     "thumbnail": "images/nikke-biscuit.webp",
     "release": "2023-03-16",
@@ -360,7 +363,7 @@
     "release": "2023-04-27",
     "category": "EVENT",
     "text": "OVER ZONE",
-    "comment": "#갓데스 #오스왈드"
+    "comment": "#0.5주년 #갓데스 #오스왈드"
   }, {
     "thumbnail": "images/minigame-white-memory.webp",
     "release": "2023-04-27",
@@ -372,7 +375,7 @@
     "release": "2023-04-27",
     "category": "PICKUP",
     "text": "도로시",
-    "comment": "#갓데스"
+    "comment": "#인헤르트"
   }, {
     "thumbnail": "images/nikke-rei.webp",
     "release": "2023-04-27",
@@ -391,5 +394,1162 @@
     "category": "CHAPTER.22",
     "text": "침략",
     "comment": "#카운터스 #방주테러"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-05-18",
+    "category": "EVENT",
+    "text": "BUNNY X 777",
+    "comment": "#777"
+  }, {
+    "thumbnail": "images/nikke-blanc.webp",
+    "release": "2023-05-18",
+    "category": "PICKUP",
+    "text": "블랑",
+    "comment": "#777"
+  }, {
+    "thumbnail": "images/nikke-noir.webp",
+    "release": "2023-05-18",
+    "category": "PICKUP",
+    "text": "누아르",
+    "comment": "#777"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-06-01",
+    "category": "EVENT",
+    "text": "QUEEN'S ORDER",
+    "comment": "#언더월드퀸"
+  }, {
+    "thumbnail": "images/nikke-rosanna.webp",
+    "release": "2023-06-01",
+    "category": "PICKUP",
+    "text": "로산나",
+    "comment": "#언더월드퀸"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-06-15",
+    "category": "EVENT",
+    "text": "BLUE WATER ISLAND",
+    "comment": "#여름"
+  }, {
+    "thumbnail": "images/nikke-mary-bay-goddess.webp",
+    "release": "2023-06-15",
+    "category": "PICKUP",
+    "text": "메어리 : 베이 갓데스",
+    "comment": "#세라핌"
+  }, {
+    "thumbnail": "images/nikke-neon-blue-ocean.webp",
+    "release": "2023-06-15",
+    "category": "PICKUP",
+    "text": "네온 : 블루 오션",
+    "comment": "#카운터스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-07-06",
+    "category": "EVENT",
+    "text": "NYA NYA PARADISE"
+  }, {
+    "thumbnail": "images/nikke-nero.webp",
+    "release": "2023-07-06",
+    "category": "PICKUP",
+    "text": "네로",
+    "comment": "#해피주"
+  }, {
+    "thumbnail": "images/chapter-23.webp",
+    "release": "2023-07-20",
+    "category": "CHAPTER.23",
+    "text": "감옥",
+    "comment": "#카운터스 #방주테러"
+  }, {
+    "thumbnail": "images/chapter-24.webp",
+    "release": "2023-07-20",
+    "category": "CHAPTER.24",
+    "text": "추방",
+    "comment": "#카운터스 #방주테러 #갓데스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-07-20",
+    "category": "EVENT",
+    "text": "GOLDEN SHIP",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/nikke-mast.webp",
+    "release": "2023-07-20",
+    "category": "PICKUP",
+    "text": "마스트",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-08-03",
+    "category": "EVENT",
+    "text": "SEA, YOU, AGAIN",
+    "comment": "#여름"
+  }, {
+    "thumbnail": "images/nikke-anis-sparkling-summer.webp",
+    "release": "2023-08-03",
+    "category": "PICKUP",
+    "text": "아니스 : 스파클링 서머",
+    "comment": "#카운터스"
+  }, {
+    "thumbnail": "images/nikke-helm-aquamarine.webp",
+    "release": "2023-08-03",
+    "category": "PICKUP",
+    "text": "헬름 : 아쿠아마린",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/nikke-anchor.webp",
+    "release": "2023-08-03",
+    "category": "PICKUP",
+    "text": "앵커",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-08-24",
+    "category": "EVENT",
+    "text": "FIRST AFFECTION",
+    "comment": "#인기투표 #마리안"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-09-21",
+    "category": "EVENT",
+    "text": "SCHOOL OF LOCK"
+  }, {
+    "thumbnail": "images/nikke-marciana.webp",
+    "release": "2023-09-21",
+    "category": "PICKUP",
+    "text": "마르차나",
+    "comment": "#아카데미아"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-10-05",
+    "category": "EVENT",
+    "text": "DAZZLING CUPID",
+    "comment": "#다즐링펄"
+  }, {
+    "thumbnail": "images/nikke-naga.webp",
+    "release": "2023-10-05",
+    "category": "PICKUP",
+    "text": "나가",
+    "comment": "#다즐링펄"
+  }, {
+    "thumbnail": "images/nikke-tia.webp",
+    "release": "2023-10-05",
+    "category": "PICKUP",
+    "text": "티아",
+    "comment": "#다즐링펄"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-10-19",
+    "category": "EVENT",
+    "text": "A.C.P.U.! FREEZE!"
+  }, {
+    "thumbnail": "images/nikke-kiri.webp",
+    "release": "2023-10-19",
+    "category": "PICKUP",
+    "text": "키리",
+    "comment": "#ACPU"
+  }, {
+    "thumbnail": "images/chapter-25.webp",
+    "release": "2023-11-02",
+    "category": "CHAPTER.25",
+    "text": "추적",
+    "comment": "#카운터스 #갓데스 #크라운왕국"
+  }, {
+    "thumbnail": "images/chapter-26.webp",
+    "release": "2023-11-02",
+    "category": "CHAPTER.26",
+    "text": "귀환",
+    "comment": "#카운터스 #갓데스 #랩칠리언"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-11-02",
+    "category": "EVENT",
+    "text": "RED ASH",
+    "comment": "#1.0주년 #갓데스 #오스왈드"
+  }, {
+    "thumbnail": "images/nikke-red-hood.webp",
+    "release": "2023-11-02",
+    "category": "PICKUP",
+    "text": "레드 후드",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/nikke-snow-white-innocent-days.webp",
+    "release": "2023-11-02",
+    "category": "PICKUP",
+    "text": "스노우 화이트 : 이노센트 데이즈",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-11-23",
+    "category": "EVENT",
+    "text": "ALONE SURVIVOR"
+  }, {
+    "thumbnail": "images/nikke-tove.webp",
+    "release": "2023-11-23",
+    "category": "PICKUP",
+    "text": "토브",
+    "comment": "#언리미티드"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-12-07",
+    "category": "EVENT",
+    "text": "NEVERLAND",
+    "comment": "#겨울"
+  }, {
+    "thumbnail": "images/nikke-ludmilla-winter-owner.webp",
+    "release": "2023-12-07",
+    "category": "PICKUP",
+    "text": "루드밀라 : 윈터 오너",
+    "comment": "#언리미티드"
+  }, {
+    "thumbnail": "images/nikke-mica-snow-buddy.webp",
+    "release": "2023-12-07",
+    "category": "PICKUP",
+    "text": "미카 : 스노우 버디",
+    "comment": "#리틀캐논"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2023-12-28",
+    "category": "EVENT",
+    "text": "NEW YEAR, NEW SWORD",
+    "comment": "#신년 #갓데스"
+  }, {
+    "thumbnail": "images/nikke-scarlet-black-shadow.webp",
+    "release": "2023-12-28",
+    "category": "PICKUP",
+    "text": "홍련 : 흑영",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-01-11",
+    "category": "EVENT",
+    "text": "LION HEART"
+  }, {
+    "thumbnail": "images/nikke-leona.webp",
+    "release": "2024-01-11",
+    "category": "PICKUP",
+    "text": "레오나",
+    "comment": "#해피주"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-01-25",
+    "category": "EVENT",
+    "text": "DIRTY BACKYARD",
+    "comment": "#언더월드퀸 #식스오"
+  }, {
+    "thumbnail": "images/nikke-moran.webp",
+    "release": "2024-01-25",
+    "category": "PICKUP",
+    "text": "목단",
+    "comment": "#언더월드퀸"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-02-08",
+    "category": "EVENT",
+    "text": "PERFECT MAID",
+    "comment": "#발렌타인 #메이드"
+  }, {
+    "thumbnail": "images/nikke-privaty-unkind-maid.webp",
+    "release": "2024-02-08",
+    "category": "PICKUP",
+    "text": "프리바티 : 언카인드 메이드",
+    "comment": "#트라이앵글"
+  }, {
+    "thumbnail": "images/nikke-ade.webp",
+    "release": "2024-02-08",
+    "category": "PICKUP",
+    "text": "에이드",
+    "comment": "#메이드포유"
+  }, {
+    "thumbnail": "images/chapter-27.webp",
+    "release": "2024-02-22",
+    "category": "CHAPTER.27",
+    "text": "탐색"
+  }, {
+    "thumbnail": "images/chapter-28.webp",
+    "release": "2024-02-22",
+    "category": "CHAPTER.28",
+    "text": "미지"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-02-22",
+    "category": "EVENT",
+    "text": "BOOM'S DAY"
+  }, {
+    "thumbnail": "images/nikke-elegg.webp",
+    "release": "2024-02-22",
+    "category": "PICKUP",
+    "text": "일레그",
+    "comment": "#일렉트릭쇼크"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-03-07",
+    "category": "EVENT",
+    "text": "KILL THE LORD"
+  }, {
+    "thumbnail": "images/nikke-d-killer-wife.webp",
+    "release": "2024-03-07",
+    "category": "PICKUP",
+    "text": "D : 킬러 와이프",
+    "comment": "#시지패러리스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-04-01",
+    "category": "EVENT",
+    "text": "LIAR'S END",
+    "comment": "#만우절"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-04-11",
+    "category": "SIDE STORY",
+    "text": "SECOND AFFECTION",
+    "comment": "#마리안 #갓데스 #크라운왕국"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-04-11",
+    "category": "EVENT",
+    "text": "ONE MORE TIME"
+  }, {
+    "thumbnail": "images/nikke-bay.webp",
+    "release": "2024-04-11",
+    "category": "PICKUP",
+    "text": "베이",
+    "comment": "#리와인드"
+  }, {
+    "thumbnail": "images/chapter-29.webp",
+    "release": "2024-04-25",
+    "category": "CHAPTER.29",
+    "text": "구출",
+    "comment": "#카운터스 #식스오 #방주동력원 #올드테일즈"
+  }, {
+    "thumbnail": "images/chapter-30.webp",
+    "release": "2024-04-25",
+    "category": "CHAPTER.30",
+    "text": "보물",
+    "comment": "#카운터스 #식스오 #방주동력원 #올드테일즈"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-04-25",
+    "category": "EVENT",
+    "text": "LAST KINGDOM",
+    "comment": "#크라운왕국 #마리안"
+  }, {
+    "thumbnail": "images/nikke-crown.webp",
+    "release": "2024-04-25",
+    "category": "PICKUP",
+    "text": "크라운",
+    "comment": "#바이스리터"
+  }, {
+    "thumbnail": "images/nikke-kilo.webp",
+    "release": "2024-04-25",
+    "category": "PICKUP",
+    "text": "킬로",
+    "comment": "#헤비그램"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-05-16",
+    "category": "EVENT",
+    "text": "DARK HERO",
+    "comment": "#방주동력원"
+  }, {
+    "thumbnail": "images/nikke-trony.webp",
+    "release": "2024-05-16",
+    "category": "PICKUP",
+    "text": "트로니",
+    "comment": "#일렉트릭쇼크"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-05-30",
+    "category": "EVENT",
+    "text": "GOLDEN COIN RUSH",
+    "comment": "#메이드"
+  }, {
+    "thumbnail": "images/nikke-soda-twinkling-bunny.webp",
+    "release": "2024-05-30",
+    "category": "PICKUP",
+    "text": "소다 : 트윙클링 바니",
+    "comment": "#메이드포유"
+  }, {
+    "thumbnail": "images/nikke-alice-wonderland-bunny.webp",
+    "release": "2024-05-30",
+    "category": "PICKUP",
+    "text": "앨리스 : 원더랜드 바니",
+    "comment": "#언리미티드"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-06-20",
+    "category": "EVENT",
+    "text": "CLAY, MORE!"
+  }, {
+    "thumbnail": "images/nikke-clay.webp",
+    "release": "2024-06-20",
+    "category": "PICKUP",
+    "text": "클레이",
+    "comment": "#리와인드"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-07-04",
+    "category": "EVENT",
+    "text": "BEAUTY FULL SHOT",
+    "comment": "#여름"
+  }, {
+    "thumbnail": "images/nikke-sakura-bloom-in-summer.webp",
+    "release": "2024-07-04",
+    "category": "PICKUP",
+    "text": "사쿠라 : 블룸 인 서머",
+    "comment": "#언더월드퀸"
+  }, {
+    "thumbnail": "images/nikke-rosanna-chic-ocean.webp",
+    "release": "2024-07-04",
+    "category": "PICKUP",
+    "text": "로산나 : 시크 오션",
+    "comment": "#언더월드퀸"
+  }, {
+    "thumbnail": "images/chapter-31.webp",
+    "release": "2024-07-25",
+    "category": "CHAPTER.31",
+    "text": "마수"
+  }, {
+    "thumbnail": "images/chapter-32.webp",
+    "release": "2024-07-25",
+    "category": "CHAPTER.32",
+    "text": "전진"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-07-25",
+    "category": "EVENT",
+    "text": "JUVENILE DAYS"
+  }, {
+    "thumbnail": "images/nikke-ein.webp",
+    "release": "2024-07-25",
+    "category": "PICKUP",
+    "text": "아인",
+    "comment": "#스쿨서클"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-08-08",
+    "category": "EVENT",
+    "text": "COLORLESS"
+  }, {
+    "thumbnail": "images/nikke-zwei.webp",
+    "release": "2024-08-08",
+    "category": "PICKUP",
+    "text": "츠바이",
+    "comment": "#스쿨서클"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-09-19",
+    "category": "EVENT",
+    "text": "NONSENSE RED",
+    "comment": "#인기투표"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-09-19",
+    "category": "EVENT",
+    "text": "JINX PLAYER"
+  }, {
+    "thumbnail": "images/nikke-rouge.webp",
+    "release": "2024-09-19",
+    "category": "PICKUP",
+    "text": "루주",
+    "comment": "#777"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-10-03",
+    "category": "EVENT",
+    "text": "PHANTOM THIEF VS DETECTIVE"
+  }, {
+    "thumbnail": "images/nikke-quency-escape-queen.webp",
+    "release": "2024-10-03",
+    "category": "PICKUP",
+    "text": "퀀시 : 이스케이프 퀸",
+    "comment": "#리얼카인드니스"
+  }, {
+    "thumbnail": "images/nikke-phantom.webp",
+    "release": "2024-10-03",
+    "category": "PICKUP",
+    "text": "팬텀",
+    "comment": "#베스트셀러"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-10-17",
+    "category": "EVENT",
+    "text": "LIFE AGAIN"
+  }, {
+    "thumbnail": "images/nikke-rumani.webp",
+    "release": "2024-10-17",
+    "category": "PICKUP",
+    "text": "루마니",
+    "comment": "#라이프토닉"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-10-17",
+    "category": "SIDE STORY",
+    "text": "WORDLESS"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-10-31",
+    "category": "EVENT",
+    "text": "OLD TALES"
+  }, {
+    "thumbnail": "images/nikke-cinderella.webp",
+    "release": "2024-10-31",
+    "category": "PICKUP",
+    "text": "신데렐라",
+    "comment": "#올드테일즈"
+  }, {
+    "thumbnail": "images/nikke-grave.webp",
+    "release": "2024-10-31",
+    "category": "PICKUP",
+    "text": "그레이브",
+    "comment": "#올드테일즈"
+  }, {
+    "thumbnail": "images/nikke-rapunzel-pure-grace.webp",
+    "release": "2024-10-31",
+    "category": "PICKUP",
+    "text": "라푼젤 : 퓨어 그레이스",
+    "comment": "#파이오니아"
+  }, {
+    "thumbnail": "images/chapter-33.webp",
+    "release": "2024-10-31",
+    "category": "CHAPTER.33",
+    "text": "격돌"
+  }, {
+    "thumbnail": "images/chapter-34.webp",
+    "release": "2024-10-31",
+    "category": "CHAPTER.34",
+    "text": "계승"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-11-21",
+    "category": "EVENT",
+    "text": "SECRET GARDEN"
+  }, {
+    "thumbnail": "images/nikke-flora.webp",
+    "release": "2024-11-21",
+    "category": "PICKUP",
+    "text": "플로라",
+    "comment": "#보타닉가든"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-12-05",
+    "category": "EVENT",
+    "text": "ICE DRAGON SAGA"
+  }, {
+    "thumbnail": "images/nikke-maiden-ice-rose.webp",
+    "release": "2024-12-05",
+    "category": "PICKUP",
+    "text": "메이든 : 아이스 로즈",
+    "comment": "#익스터너"
+  }, {
+    "thumbnail": "images/nikke-guillotine-winter-slayer.webp",
+    "release": "2024-12-05",
+    "category": "PICKUP",
+    "text": "길로틴 : 윈터 슬레이어",
+    "comment": "#익스터너"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2024-12-26",
+    "category": "EVENT",
+    "text": "FOOTSTEP, WALK, RUN"
+  }, {
+    "thumbnail": "images/nikke-rapi-red-hood.webp",
+    "release": "2024-12-26",
+    "category": "PICKUP",
+    "text": "라피 : 레드 후드",
+    "comment": "#카운터스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-01-01",
+    "category": "EVENT",
+    "text": "OUT OF UNIFORM"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-01-16",
+    "category": "EVENT",
+    "text": "WISDOM SPRING"
+  }, {
+    "thumbnail": "images/nikke-mana.webp",
+    "release": "2025-01-16",
+    "category": "PICKUP",
+    "text": "마나",
+    "comment": "#MMR"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-01-30",
+    "category": "EVENT",
+    "text": "ROMANTIC VALENTINE"
+  }, {
+    "thumbnail": "images/nikke-mast-romantic-maid.webp",
+    "release": "2025-01-30",
+    "category": "PICKUP",
+    "text": "마스트 : 로맨틱 메이드",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/nikke-anchor-innocent-maid.webp",
+    "release": "2025-01-30",
+    "category": "PICKUP",
+    "text": "앵커 : 이노센트 메이드",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/chapter-35.webp",
+    "release": "2025-02-20",
+    "category": "CHAPTER.35",
+    "text": "대화"
+  }, {
+    "thumbnail": "images/chapter-36.webp",
+    "release": "2025-02-20",
+    "category": "CHAPTER.36",
+    "text": "배신"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-03-13",
+    "category": "EVENT",
+    "text": "FOR REST"
+  }, {
+    "thumbnail": "images/nikke-trina.webp",
+    "release": "2025-03-13",
+    "category": "PICKUP",
+    "text": "트리나",
+    "comment": "#보타닉가든"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-03-27",
+    "category": "EVENT",
+    "text": "NEW FLAVOR"
+  }, {
+    "thumbnail": "images/nikke-brady.webp",
+    "release": "2025-03-27",
+    "category": "PICKUP",
+    "text": "브래디",
+    "comment": "#쿠킹오일"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-04-01",
+    "category": "EVENT",
+    "text": "FOOL BURST DAY"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-04-10",
+    "category": "EVENT",
+    "text": "TRUE FLAVOR"
+  }, {
+    "thumbnail": "images/nikke-crust.webp",
+    "release": "2025-04-10",
+    "category": "PICKUP",
+    "text": "크러스트",
+    "comment": "#쿠킹오일"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-04-10",
+    "category": "SIDE STORY",
+    "text": "MUDFISH"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-04-24",
+    "category": "EVENT",
+    "text": "UNBREAKABLE SPHERE"
+  }, {
+    "thumbnail": "images/nikke-little-mermaid.webp",
+    "release": "2025-04-24",
+    "category": "PICKUP",
+    "text": "리틀 머메이드",
+    "comment": "#올드테일즈"
+  }, {
+    "thumbnail": "images/nikke-mihara-bonding-chain.webp",
+    "release": "2025-04-24",
+    "category": "PICKUP",
+    "text": "미하라 : 본딩 체인",
+    "comment": "#워드리스"
+  }, {
+    "thumbnail": "images/nikke-mori.webp",
+    "release": "2025-04-24",
+    "category": "PICKUP",
+    "text": "모리",
+    "comment": "#인큐베이터"
+  }, {
+    "thumbnail": "images/chapter-37.webp",
+    "release": "2025-04-24",
+    "category": "CHAPTER.37",
+    "text": "분투"
+  }, {
+    "thumbnail": "images/chapter-38.webp",
+    "release": "2025-04-24",
+    "category": "CHAPTER.38",
+    "text": "탐식"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-05-15",
+    "category": "EVENT",
+    "text": "ARCANE ARCHIVE"
+  }, {
+    "thumbnail": "images/nikke-arcana.webp",
+    "release": "2025-05-15",
+    "category": "PICKUP",
+    "text": "아르카나",
+    "comment": "#베스트셀러"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-05-29",
+    "category": "EVENT",
+    "text": "LORD, FOR JUSTICE"
+  }, {
+    "thumbnail": "images/nikke-k.webp",
+    "release": "2025-05-29",
+    "category": "PICKUP",
+    "text": "K",
+    "comment": "#시지패러리스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-07-03",
+    "category": "EVENT",
+    "text": "OVER THE HORIZON"
+  }, {
+    "thumbnail": "images/nikke-sora.webp",
+    "release": "2025-07-03",
+    "category": "PICKUP",
+    "text": "소라",
+    "comment": "#오버더호라이즌"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-07-17",
+    "category": "EVENT",
+    "text": "BOOM! THE GHOST!"
+  }, {
+    "thumbnail": "images/nikke-dorothy-serendipity.webp",
+    "release": "2025-07-17",
+    "category": "PICKUP",
+    "text": "도로시 : 세렌디피티",
+    "comment": "#인헤르트"
+  }, {
+    "thumbnail": "images/nikke-elegg-boom-and-shock.webp",
+    "release": "2025-07-17",
+    "category": "PICKUP",
+    "text": "일레그 : 붐 앤 쇼크",
+    "comment": "#일렉트릭쇼크"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-08-07",
+    "category": "EVENT",
+    "text": "ABSOLUTE"
+  }, {
+    "thumbnail": "images/nikke-emma-tactical-up.webp",
+    "release": "2025-08-07",
+    "category": "PICKUP",
+    "text": "엠마 : 택티컬 업",
+    "comment": "#앱솔루트"
+  }, {
+    "thumbnail": "images/nikke-eunhwa-tactical-up.webp",
+    "release": "2025-08-07",
+    "category": "PICKUP",
+    "text": "은화 : 택티컬 업",
+    "comment": "#앱솔루트"
+  }, {
+    "thumbnail": "images/nikke-vesti-tactical-up.webp",
+    "release": "2025-08-07",
+    "category": "PICKUP",
+    "text": "베스티 : 택티컬 업",
+    "comment": "#앱솔루트"
+  }, {
+    "thumbnail": "images/chapter-39.webp",
+    "release": "2025-08-07",
+    "category": "CHAPTER.39",
+    "text": "인자"
+  }, {
+    "thumbnail": "images/chapter-40.webp",
+    "release": "2025-08-07",
+    "category": "CHAPTER.40",
+    "text": "선택"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-09-04",
+    "category": "EVENT",
+    "text": "COINS IN RUSH"
+  }, {
+    "thumbnail": "images/nikke-ade-agent-bunny.webp",
+    "release": "2025-09-04",
+    "category": "PICKUP",
+    "text": "에이드 : 에이전트 바니",
+    "comment": "#메이드포유"
+  }, {
+    "thumbnail": "images/nikke-milk-blooming-bunny.webp",
+    "release": "2025-09-04",
+    "category": "PICKUP",
+    "text": "밀크 : 블루밍 바니",
+    "comment": "#카페스위티"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-10-16",
+    "category": "SIDE STORY",
+    "text": "EDEN SPEAR"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-10-16",
+    "category": "EVENT",
+    "text": "YES, MY COMMANDER"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-10-16",
+    "category": "EVENT",
+    "text": "GO! NINJA THIEF!"
+  }, {
+    "thumbnail": "images/nikke-delta-ninja-thief.webp",
+    "release": "2025-10-16",
+    "category": "PICKUP",
+    "text": "델타 : 닌자 시프",
+    "comment": "#스카우팅"
+  }, {
+    "thumbnail": "images/chapter-41.webp",
+    "release": "2025-10-30",
+    "category": "CHAPTER.41",
+    "text": "탄생"
+  }, {
+    "thumbnail": "images/chapter-42.webp",
+    "release": "2025-10-30",
+    "category": "CHAPTER.42",
+    "text": "유일"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-10-30",
+    "category": "EVENT",
+    "text": "GODDESS FALL"
+  }, {
+    "thumbnail": "images/nikke-nayuta.webp",
+    "release": "2025-10-30",
+    "category": "PICKUP",
+    "text": "나유타",
+    "comment": "#파이오니아"
+  }, {
+    "thumbnail": "images/nikke-liberalio.webp",
+    "release": "2025-10-30",
+    "category": "PICKUP",
+    "text": "리버렐리오",
+    "comment": "#헬레틱"
+  }, {
+    "thumbnail": "images/nikke-chime.webp",
+    "release": "2025-10-30",
+    "category": "PICKUP",
+    "text": "차임",
+    "comment": "#바이스리터"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-11-20",
+    "category": "EVENT",
+    "text": "BLANK TICKET"
+  }, {
+    "thumbnail": "images/nikke-soline-frost-ticket.webp",
+    "release": "2025-11-20",
+    "category": "PICKUP",
+    "text": "솔린 : 프로스트 티켓",
+    "comment": "#인피니티레일"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2025-12-04",
+    "category": "EVENT",
+    "text": "TERMINUS TICKET"
+  }, {
+    "thumbnail": "images/nikke-placeholder.webp",
+    "release": "2025-12-04",
+    "category": "PICKUP",
+    "text": "디젤 : 윈터 스위츠",
+    "comment": "#인피니티레일"
+  }, {
+    "thumbnail": "images/nikke-placeholder.webp",
+    "release": "2025-12-04",
+    "category": "PICKUP",
+    "text": "브리드 : 사일런트 트랙",
+    "comment": "#인피니티레일"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-01-01",
+    "category": "EVENT",
+    "text": "ARK GUARDIAN"
+  }, {
+    "thumbnail": "images/nikke-snow-white-heavy-arms.webp",
+    "release": "2026-01-01",
+    "category": "PICKUP",
+    "text": "스노우 화이트 : 헤비 암즈",
+    "comment": "#파이오니아"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-01-15",
+    "category": "EVENT",
+    "text": "SIN EDITOR"
+  }, {
+    "thumbnail": "images/nikke-label.webp",
+    "release": "2026-01-15",
+    "category": "PICKUP",
+    "text": "레이블",
+    "comment": "#베스트셀러"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-01-29",
+    "category": "EVENT",
+    "text": "FATAL MAID"
+  }, {
+    "thumbnail": "images/nikke-velvet.webp",
+    "release": "2026-01-29",
+    "category": "PICKUP",
+    "text": "벨벳",
+    "comment": "#메이드포유"
+  }, {
+    "thumbnail": "images/chapter-43.webp",
+    "release": "2026-02-12",
+    "category": "CHAPTER.43",
+    "text": "열쇠"
+  }, {
+    "thumbnail": "images/chapter-44.webp",
+    "release": "2026-02-12",
+    "category": "CHAPTER.44",
+    "text": "행보"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-03-05",
+    "category": "EVENT",
+    "text": "ENTER HEAVEN"
+  }, {
+    "thumbnail": "images/nikke-e-h.webp",
+    "release": "2026-03-05",
+    "category": "PICKUP",
+    "text": "E.H.",
+    "comment": "#이그조틱"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-03-19",
+    "category": "EVENT",
+    "text": "2X2 LOVE"
+  }, {
+    "thumbnail": "images/nikke-arcana-fortune-mate.webp",
+    "release": "2026-03-19",
+    "category": "PICKUP",
+    "text": "아르카나 : 포춘 메이트",
+    "comment": "#베스트셀러"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-04-01",
+    "category": "EVENT",
+    "text": "FOOL METAL PANIC!"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-04-09",
+    "category": "EVENT",
+    "text": "GOOD WORLD"
+  }, {
+    "thumbnail": "images/nikke-snow-crane.webp",
+    "release": "2026-04-09",
+    "category": "PICKUP",
+    "text": "백학",
+    "comment": "#베일드오더"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-04-09",
+    "category": "SIDE STORY",
+    "text": "PRETTY STAR"
+  }, {
+    "thumbnail": "images/chapter-45.webp",
+    "release": "2026-04-23",
+    "category": "CHAPTER.45",
+    "text": "죗값"
+  }, {
+    "thumbnail": "images/chapter-46.webp",
+    "release": "2026-04-23",
+    "category": "CHAPTER.46",
+    "text": "신생"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-04-23",
+    "category": "EVENT",
+    "text": "STAR ANIS"
+  }, {
+    "thumbnail": "images/nikke-anis-star.webp",
+    "release": "2026-04-23",
+    "category": "PICKUP",
+    "text": "아니스 : 스타",
+    "comment": "#카운터스"
+  }, {
+    "thumbnail": "images/nikke-neon-vision-eye.webp",
+    "release": "2026-04-23",
+    "category": "PICKUP",
+    "text": "네온 : 비전 아이",
+    "comment": "#카운터스"
+  }, {
+    "thumbnail": "images/nikke-avistar.webp",
+    "release": "2026-04-23",
+    "category": "PICKUP",
+    "text": "아비스타",
+    "comment": "#오버시어"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-05-14",
+    "category": "EVENT",
+    "text": "B-SIDE IDOL"
+  }, {
+    "thumbnail": "images/nikke-mint.webp",
+    "release": "2026-05-14",
+    "category": "PICKUP",
+    "text": "민트",
+    "comment": "#TTSTAR"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-05-28",
+    "category": "EVENT",
+    "text": "BITTER SPICE"
+  }, {
+    "thumbnail": "images/nikke-prika.webp",
+    "release": "2026-05-28",
+    "category": "PICKUP",
+    "text": "프리카",
+    "comment": "#TTSTAR"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-06-11",
+    "category": "EVENT",
+    "text": "ARK RANGER",
+    "comment": "#여신전대아크레인저"
+  }, {
+    "thumbnail": "images/nikke-ark-ranger-black.webp",
+    "release": "2026-06-11",
+    "category": "PICKUP",
+    "text": "아크레인저 블랙",
+    "comment": "#여신전대아크레인저"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-07-02",
+    "category": "EVENT",
+    "text": "WAVE TO YOU"
+  }, {
+    "thumbnail": "images/nikke-cinderella-crystal-wave.webp",
+    "release": "2026-07-02",
+    "category": "PICKUP",
+    "text": "신데렐라 : 크리스탈 웨이브",
+    "comment": "#올드테일즈"
+  }, {
+    "thumbnail": "images/nikke-marciana-marine-study.webp",
+    "release": "2026-07-02",
+    "category": "PICKUP",
+    "text": "마르차나 : 마린 스터디",
+    "comment": "#이지스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-07-23",
+    "category": "EVENT",
+    "text": "PROJECT MATIS",
+    "comment": "#메티스"
+  }, {
+    "thumbnail": "images/nikke-laplace-ultimate-hero.webp",
+    "release": "2026-07-23",
+    "category": "PICKUP",
+    "text": "라플라스 : 얼티밋 히어로",
+    "comment": "#메티스"
+  }, {
+    "thumbnail": "images/nikke-maxwell-ordinary-mechanic.webp",
+    "release": "2026-07-23",
+    "category": "PICKUP",
+    "text": "맥스웰 : 오디너리 메카닉",
+    "comment": "#메티스"
+  }, {
+    "thumbnail": "images/chapter-47.webp",
+    "release": "2026-08-13",
+    "category": "CHAPTER.47",
+    "text": "개전"
+  }, {
+    "thumbnail": "images/chapter-48.webp",
+    "release": "2026-08-13",
+    "category": "CHAPTER.48",
+    "text": "부활"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-09-03",
+    "category": "EVENT",
+    "text": "GREAT VILLAIN UNION"
+  }, {
+    "thumbnail": "images/nikke-drake-great-villain.webp",
+    "release": "2026-09-03",
+    "category": "PICKUP",
+    "text": "드레이크 : 그레이트 빌런",
+    "comment": "#메티스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-09-17",
+    "category": "EVENT",
+    "text": "COIN RUSH SHOWDOWN"
+  }, {
+    "thumbnail": "images/nikke-placeholder.webp",
+    "release": "2026-09-17",
+    "category": "PICKUP",
+    "text": "길티 : 마이티 바니",
+    "comment": "#리얼카인드니스"
+  }, {
+    "thumbnail": "images/nikke-sin-swift-bunny.webp",
+    "release": "2026-09-17",
+    "category": "PICKUP",
+    "text": "신 : 스위프트 바니",
+    "comment": "#리얼카인드니스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-10-08",
+    "category": "EVENT",
+    "text": "LITTLE WITCH TRICK"
+  }, {
+    "thumbnail": "images/nikke-placeholder.webp",
+    "release": "2026-10-08",
+    "category": "PICKUP",
+    "text": "벨로타 : 펌킨 위치",
+    "comment": "#리틀캐논"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-10-08",
+    "category": "EVENT",
+    "text": "MOST BEAUTIFUL MAID",
+    "comment": "#올드테일즈"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-10-08",
+    "category": "SIDE STORY",
+    "text": "GINGERBREAD HOUSE"
+  }, {
+    "thumbnail": "images/chapter-49.webp",
+    "release": "2026-10-29",
+    "category": "CHAPTER.49",
+    "text": "결전"
+  }, {
+    "thumbnail": "images/chapter-50.webp",
+    "release": "2026-10-29",
+    "category": "CHAPTER.50",
+    "text": "부상"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-10-29",
+    "category": "EVENT",
+    "text": "MARIA-N",
+    "comment": "#마리안"
+  }, {
+    "thumbnail": "images/nikke-marian-queen.webp",
+    "release": "2026-10-29",
+    "category": "PICKUP",
+    "text": "마리안 : 퀸",
+    "comment": "#카운터스 #마리안"
+  }, {
+    "thumbnail": "images/nikke-scarlet-goddeath.webp",
+    "release": "2026-10-29",
+    "category": "PICKUP",
+    "text": "홍련 : 갓데스",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/nikke-rapunzel-sanctuary.webp",
+    "release": "2026-10-29",
+    "category": "PICKUP",
+    "text": "라푼젤 : 생츄어리",
+    "comment": "#갓데스"
+  }, {
+    "thumbnail": "images/placeholder.webp",
+    "release": "2026-11-19",
+    "category": "EVENT",
+    "text": "SKY ON THE ROCK"
+  }, {
+    "thumbnail": "images/nikke-sky.webp",
+    "release": "2026-11-19",
+    "category": "PICKUP",
+    "text": "스카이",
+    "comment": "#오버더호라이즌"
   }
 ]
