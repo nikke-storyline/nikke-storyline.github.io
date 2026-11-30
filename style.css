@@ -7,6 +7,30 @@ body {
   container-type: inline-size;
 }
 
+.page-header {
+  padding: 16px 16px 0;
+  max-width: 1070px;
+  text-align: center;
+}
+
+.page-header-img {
+  display: inline-block;
+  height: 72px;
+  width: auto;
+  max-width: 100%;
+}
+
+.page-title {
+  margin: 0;
+  padding: 16px 16px 0;
+  max-width: 1070px;
+  text-align: center;
+  color: #fff;
+  font-family: "Antonio", sans-serif;
+  font-size: 24pt;
+  letter-spacing: 0.06em;
+}
+
 .grid-status {
   grid-column: 1 / -1;
   color: #fff;
