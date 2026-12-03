@@ -1,4 +1,17 @@
-// 3-column lanes: EVENT | CHAPTER.xx | everything else.
+const QUEST_TAGS = new Set(["세르반", "미니게임", "카세트테이프"]);
+
+// Side-quest/extra reminders highlighted on storyline view (hidden on releases view).
+// 랩칠리언 is a BlaBla side quest through Chapter 18, then a regular story tag after.
+function isQuestTag(tag, item) {
+  if (QUEST_TAGS.has(tag)) return true;
+  if (tag === "랩칠리언") {
+    const m = /^CHAPTER\.(\d+)$/.exec(item.category || "");
+    return m !== null && Number(m[1]) <= 18;
+  }
+  return false;
+}
+
+// 3-column lanes (releases view): EVENT | CHAPTER.xx | everything else.
 function laneOf(category = "") {
   if (category === "EVENT") return "event";
   if (category.startsWith("CHAPTER")) return "chapter";
@@ -38,49 +51,78 @@ async function fetchJson(path) {
   return response.json();
 }
 
-function renderItems(grid, items, { showDates }) {
+function buildPane(item, lane, row, { showQuestTags }) {
+  const pane = document.createElement("div");
+  pane.className = `pane colored-corners pane--${lane}`;
+  pane.style.setProperty("--row", row);
+
+  const img = document.createElement("img");
+  img.className = "pane-thumbnail";
+  img.src = item.thumbnail || "";
+  img.alt = item.text ? `${item.category || ""} ${item.text}`.trim() : "Thumbnail";
+  img.loading = "lazy"; // Helpful when rendering hundreds of panes
+
+  const meta = document.createElement("div");
+  meta.className = "pane-meta";
+
+  const categoryEl = document.createElement("div");
+  categoryEl.className = "pane-category";
+  categoryEl.textContent = item.category ?? "";
+
+  const textEl = document.createElement("div");
+  textEl.className = "pane-text";
+  textEl.textContent = item.text ?? "";
+
+  meta.append(categoryEl, textEl);
+
+  const tags = (item.comment || []).filter((t) => showQuestTags || !isQuestTag(t, item));
+  if (tags.length) {
+    const commentEl = document.createElement("div");
+    commentEl.className = "pane-comment";
+    for (const tag of tags) {
+      const tagEl = document.createElement("span");
+      tagEl.className = isQuestTag(tag, item) ? "pane-tag pane-tag--highlight" : "pane-tag";
+      tagEl.textContent = `#${tag}`;
+      commentEl.append(tagEl);
+    }
+    meta.append(commentEl);
+  }
+
+  pane.append(img, meta);
+  return pane;
+}
+
+function renderReleases(grid, items) {
   const fragment = document.createDocumentFragment();
   let row = 0;
   let lastRelease = null;
 
   for (const item of items) {
-    if (showDates && item.release && item.release !== lastRelease) {
+    if (item.release && item.release !== lastRelease) {
       fragment.appendChild(dateSeparator(item.release, ++row));
       lastRelease = item.release;
     }
+    fragment.appendChild(buildPane(item, laneOf(item.category), ++row, { showQuestTags: false }));
+  }
 
-    const pane = document.createElement("div");
-    pane.className = `pane colored-corners pane--${laneOf(item.category)}`;
-    pane.style.setProperty("--row", ++row);
+  grid.replaceChildren(fragment);
+}
 
-    const img = document.createElement("img");
-    img.className = "pane-thumbnail";
-    img.src = item.thumbnail || "";
-    img.alt = item.text ? `${item.category || ""} ${item.text}`.trim() : "Thumbnail";
-    img.loading = "lazy"; // Helpful when rendering hundreds of panes
+// Each storyline row is [requiredId | null, recommendedId | null].
+function renderStoryline(grid, catalog, rows) {
+  const fragment = document.createDocumentFragment();
+  let row = 0;
 
-    const meta = document.createElement("div");
-    meta.className = "pane-meta";
+  for (const [reqId, recId] of rows) {
+    const req = reqId ? catalog[reqId] : null;
+    const rec = recId ? catalog[recId] : null;
+    if (reqId && !req) console.warn(`Unknown catalog id in storyline.json: ${reqId}`);
+    if (recId && !rec) console.warn(`Unknown catalog id in storyline.json: ${recId}`);
+    if (!req && !rec) continue;
 
-    const categoryEl = document.createElement("div");
-    categoryEl.className = "pane-category";
-    categoryEl.textContent = item.category ?? "";
-
-    const textEl = document.createElement("div");
-    textEl.className = "pane-text";
-    textEl.textContent = item.text ?? "";
-
-    meta.append(categoryEl, textEl);
-
-    if (item.comment) {
-      const commentEl = document.createElement("div");
-      commentEl.className = "pane-comment";
-      commentEl.textContent = item.comment;
-      meta.append(commentEl);
-    }
-
-    pane.append(img, meta);
-    fragment.appendChild(pane);
+    ++row;
+    if (req) fragment.appendChild(buildPane(req, "required", row, { showQuestTags: true }));
+    if (rec) fragment.appendChild(buildPane(rec, "recommended", row, { showQuestTags: true }));
   }
 
   grid.replaceChildren(fragment);
@@ -98,23 +140,13 @@ async function init() {
       const items = Object.values(catalog)
         .filter(isReleaseItem)
         .sort((a, b) => (a.release || "").localeCompare(b.release || ""));
-      renderItems(grid, items, { showDates: true });
+      renderReleases(grid, items);
     } else {
-      const [catalog, storylineIds] = await Promise.all([
+      const [catalog, rows] = await Promise.all([
         fetchJson("data/catalog.json"),
         fetchJson("data/storyline.json"),
       ]);
-      const items = [];
-      for (const entry of storylineIds) {
-        const id = typeof entry === "string" ? entry : entry.id;
-        const base = catalog[id];
-        if (!base) {
-          console.warn(`Unknown catalog id in storyline.json: ${id}`);
-          continue;
-        }
-        items.push(typeof entry === "string" ? base : { ...base, ...entry });
-      }
-      renderItems(grid, items, { showDates: false });
+      renderStoryline(grid, catalog, rows);
     }
   } catch (err) {
     console.error(err);

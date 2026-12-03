@@ -9,7 +9,7 @@ body {
 
 .page-header {
   padding: 16px 16px 0;
-  max-width: 1070px;
+  max-width: 800px;
   text-align: center;
 }
 
@@ -36,7 +36,7 @@ body {
   color: #fff;
 }
 
-/* 1 or 3 columns only: 3 need 3*260+2*10 = 800px; capped where 4 would fit (4*260+3*10). */
+/* 1 or 3 columns (releases): 3 need 3*260+2*10 = 800px; capped at 4*260+3*10 = 1070px. */
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -46,14 +46,31 @@ body {
   font-family: sans-serif;
 }
 
+/* 1 or 2 columns (storyline): 2 need 2*260+10 = 530px; capped at 3*260+2*10 = 800px. */
+body[data-view="storyline"] .grid {
+  max-width: 800px;
+}
+
+/* 530px + 2*16px padding */
+@container (min-width: 562px) {
+  body[data-view="storyline"] .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body[data-view="storyline"] .pane { grid-row: var(--row); }
+  .pane--required    { grid-column: 1; }
+  .pane--recommended { grid-column: 2; }
+}
+
 /* 800px + 2*16px padding */
 @container (min-width: 832px) {
-  .grid {
+  body[data-view="releases"] .grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   /* One row per card/separator (--row from app.js), column by category. */
-  .pane, .date-sep { grid-row: var(--row); }
+  body[data-view="releases"] .pane,
+  body[data-view="releases"] .date-sep { grid-row: var(--row); }
   .pane--event   { grid-column: 1; }
   .pane--chapter { grid-column: 2; }
   .pane--other   { grid-column: 3; }
@@ -152,9 +169,17 @@ body {
 
 .pane-comment {
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 5px;
   font-size: 9px;
   color: #ccc;
   font-family: sans-serif;
+}
+
+.pane-tag--highlight {
+  color: #ffbe0b;
+  font-weight: 600;
 }
 
 .date-sep {
