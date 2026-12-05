@@ -1,16 +1,3 @@
-const QUEST_TAGS = new Set(["세르반", "미니게임", "카세트테이프", "유실물"]);
-
-// Side-quest/extra reminders highlighted on storyline view (hidden on releases view).
-// 랩칠리언 is a BlaBla side quest through Chapter 18, then a regular story tag after.
-function isQuestTag(tag, item) {
-  if (QUEST_TAGS.has(tag)) return true;
-  if (tag === "랩칠리언") {
-    const m = /^CHAPTER\.(\d+)$/.exec(item.category || "");
-    return m !== null && Number(m[1]) <= 18;
-  }
-  return false;
-}
-
 function isMilestoneTag(tag) {
   return tag === "신년" || /^\d+(\.\d+)?주년$/.test(tag);
 }
@@ -55,9 +42,9 @@ async function fetchJson(path) {
   return response.json();
 }
 
-function buildPane(item, lane, row, { showQuestTags }) {
+function buildPane(item, lane, row, { showExtras }) {
   const pane = document.createElement("div");
-  pane.className = `pane colored-corners pane--${lane}`;
+  pane.className = `pane pane--${lane}`;
   pane.style.setProperty("--row", row);
 
   const img = document.createElement("img");
@@ -79,22 +66,26 @@ function buildPane(item, lane, row, { showQuestTags }) {
 
   meta.append(categoryEl, textEl);
 
-  const tags = (item.comment || []).filter((t) => showQuestTags || !isQuestTag(t, item));
-  if (tags.length) {
+  const tags = item.tags || [];
+  const extras = showExtras ? item.extras || [] : [];
+  if (tags.length || extras.length) {
     const commentEl = document.createElement("div");
     commentEl.className = "pane-comment";
-      for (const tag of tags) {
-        const tagEl = document.createElement("span");
-        if (isQuestTag(tag, item)) {
-          tagEl.className = "pane-tag pane-tag--highlight";
-        } else if (isMilestoneTag(tag)) {
-          tagEl.className = "pane-tag pane-tag--milestone";
-        } else {
-          tagEl.className = "pane-tag";
-        }
-        tagEl.textContent = `#${tag}`;
-        commentEl.append(tagEl);
-      }
+
+    for (const tag of tags) {
+      const tagEl = document.createElement("span");
+      tagEl.className = isMilestoneTag(tag) ? "pane-tag pane-tag--milestone" : "pane-tag";
+      tagEl.textContent = `#${tag}`;
+      commentEl.append(tagEl);
+    }
+
+    for (const extra of extras) {
+      const tagEl = document.createElement("span");
+      tagEl.className = "pane-tag pane-tag--highlight";
+      tagEl.textContent = `#${extra}`;
+      commentEl.append(tagEl);
+    }
+
     meta.append(commentEl);
   }
 
@@ -112,33 +103,50 @@ function renderReleases(grid, items) {
       fragment.appendChild(dateSeparator(item.release, ++row));
       lastRelease = item.release;
     }
-    fragment.appendChild(buildPane(item, laneOf(item.category), ++row, { showQuestTags: false }));
+    fragment.appendChild(buildPane(item, laneOf(item.category), ++row, { showExtras: false }));
   }
 
   grid.replaceChildren(fragment);
 }
 
-// Each storyline row is [requiredId | null, recommendedId | null].
+// Flat list: "*id" = required (col 1), "id" = recommended (col 2), or { id, required, ...overrides }.
 // Cards span 2 half-row tracks so left/right columns interleave by half a card.
-function renderStoryline(grid, catalog, rows) {
+function renderStoryline(grid, catalog, entries) {
   const fragment = document.createDocumentFragment();
   let col1End = 1;
   let col2End = 1;
 
-  for (const [reqId, recId] of rows) {
-    const req = reqId ? catalog[reqId] : null;
-    const rec = recId ? catalog[recId] : null;
-    if (reqId && !req) console.warn(`Unknown catalog id in storyline.json: ${reqId}`);
-    if (recId && !rec) console.warn(`Unknown catalog id in storyline.json: ${recId}`);
-
-    if (req) {
-      const r1 = Math.max(col1End, col2End - 1);
-      fragment.appendChild(buildPane(req, "required", r1, { showQuestTags: true }));
-      col1End = r1 + 2;
+  for (const entry of entries) {
+    let id, required, overrides;
+    if (typeof entry === "string") {
+      required = entry.startsWith("*");
+      id = required ? entry.slice(1) : entry;
+      overrides = null;
+    } else {
+      ({ id, required = false, ...overrides } = entry);
     }
-    if (rec) {
+
+    const base = catalog[id];
+    if (!base) {
+      console.warn(`Unknown catalog id in storyline.json: ${id}`);
+      continue;
+    }
+
+    // Nikke pickup/liberation entries represent bond stories in the storyline view.
+    const isNikke = base.category === "PICKUP" || base.category === "LIBERATION";
+    const item = {
+      ...base,
+      ...(isNikke ? { category: "BOND" } : null),
+      ...overrides,
+    };
+
+    if (required) {
+      const r1 = Math.max(col1End, col2End - 1);
+      fragment.appendChild(buildPane(item, "required", r1, { showExtras: true }));
+      col1End = r1 + 2;
+    } else {
       const r2 = Math.max(col2End, col1End - 1);
-      fragment.appendChild(buildPane(rec, "recommended", r2, { showQuestTags: true }));
+      fragment.appendChild(buildPane(item, "recommended", r2, { showExtras: true }));
       col2End = r2 + 2;
     }
   }
@@ -160,11 +168,11 @@ async function init() {
         .sort((a, b) => (a.release || "").localeCompare(b.release || ""));
       renderReleases(grid, items);
     } else {
-      const [catalog, rows] = await Promise.all([
+      const [catalog, entries] = await Promise.all([
         fetchJson("data/catalog.json"),
         fetchJson("data/storyline.json"),
       ]);
-      renderStoryline(grid, catalog, rows);
+      renderStoryline(grid, catalog, entries);
     }
   } catch (err) {
     console.error(err);
