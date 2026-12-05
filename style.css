@@ -12,13 +12,14 @@ body[data-view="storyline"] {
 }
 
 .page-header {
-  padding: 16px 16px 0;
+  padding: 12px 8px 0;
+  max-width: 800px;
   text-align: center;
 }
 
 .page-header-img {
   display: inline-block;
-  height: 72px;
+  height: 60px;
   width: auto;
   max-width: 100%;
 }
@@ -49,13 +50,14 @@ body[data-view="storyline"] {
   font-family: sans-serif;
 }
 
-/* Always 2 equal columns filling full width: 10px | col1 | 10px | col2 | 10px. */
+/* Always 2 equal columns: 8px | col1 | 8px | col2 | 8px, capped at 800px on desktop. */
 body[data-view="storyline"] .grid {
-  max-width: none;
-  padding: 10px;
+  max-width: 800px;
+  padding: 8px;
+  gap: 8px;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  /* Half-row tracks: 2*36px + 10px gap = 82px card height, 46px stagger offset. */
-  grid-auto-rows: minmax(36px, auto);
+  /* Half-row tracks: 2*29px + 8px gap = 66px card height, 37px stagger offset. */
+  grid-auto-rows: minmax(29px, auto);
 }
 
 body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
@@ -139,32 +141,33 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
 }
 
 .pane-thumbnail {
-  width: 64px;
-    height: 64px;
-    margin: 8px;
-    flex-shrink: 0;
-    object-fit: cover;
-    background-color: transparent; /* Let the pane's #1f2f4c show through the faded edge */
-  
-    /* 62x62 center is fully visible (black/opaque in mask); outer ~1px fades out */
-    -webkit-mask-image:
-      linear-gradient(to right, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%),
-      linear-gradient(to bottom, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%);
-    -webkit-mask-composite: source-in;
-  
-    mask-image:
-      linear-gradient(to right, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%),
-      linear-gradient(to bottom, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%);
-    mask-composite: intersect;
+  width: 52px;
+  height: 52px;
+  margin: 6px;
+  flex-shrink: 0;
+  object-fit: cover;
+  background-color: transparent; /* Let the pane's #1f2f4c show through the faded edge */
+
+  /* Center is fully visible (black/opaque in mask); outer ~1px fades out */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%),
+    linear-gradient(to bottom, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%);
+  -webkit-mask-composite: source-in;
+
+  mask-image:
+    linear-gradient(to right, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%),
+    linear-gradient(to bottom, transparent 0px, #000 1px, #000 calc(100% - 1px), transparent 100%);
+  mask-composite: intersect;
 }
 
 .pane-meta {
   display: flex;
   flex-direction: column;
   align-self: stretch;
-  padding: 8px 0;          /* line up with the thumbnail's top/bottom edges */
+  min-width: 0;
+  padding: 6px 6px 6px 0;  /* line up with the thumbnail's top/bottom edges */
   gap: 2px;                /* spacing between lines */
-  margin-left: 8px;
+  margin-left: 6px;
 }
 
 .pane-comment {
@@ -210,15 +213,61 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
 }
 
 .pane-category {
-  font-size: 10pt;
+  font-size: 9pt;
   color: #fff;
   font-family: "Antonio", sans-serif;
-  line-height: 1.6;
+  line-height: 1.4;
 }
 
 .pane-text {
-  font-size: 14pt;
+  font-size: 12pt;
   color: #fff;
   font-weight: 600;
   font-family: "Montserrat", sans-serif;
+  line-height: 1.25;
+}
+
+/* Compact mobile sizing (e.g. iPhone 393px viewport with 2 columns side-by-side). */
+@media (max-width: 600px) {
+  .page-header {
+    padding: 8px 6px 0;
+  }
+
+  .page-header-img {
+    height: 44px;
+  }
+
+  body[data-view="storyline"] .grid {
+    padding: 6px;
+    gap: 6px;
+    /* Half-row tracks: 2*23px + 6px gap = 52px card height, 29px stagger offset. */
+    grid-auto-rows: minmax(23px, auto);
+  }
+
+  .pane-thumbnail {
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+  }
+
+  .pane-meta {
+    padding: 5px 5px 5px 0;
+    margin-left: 4px;
+    gap: 1px;
+  }
+
+  .pane-category {
+    font-size: 8pt;
+    line-height: 1.2;
+  }
+
+  .pane-text {
+    font-size: 10pt;
+    line-height: 1.2;
+  }
+
+  .pane-comment {
+    font-size: 8px;
+    gap: 0 4px;
+  }
 }
