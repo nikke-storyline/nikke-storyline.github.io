@@ -169,7 +169,7 @@
     "release": "2022-11-04",
     "category": "CHAPTER.16",
     "text": "낙인",
-    "comment": ["방주테러", "랩칠리언"]
+    "comment": ["방주 테러", "랩칠리언"]
   },
   "event-no-caller-id": {
     "thumbnail": "images/event-no-caller-id.webp",
@@ -203,7 +203,7 @@
     "release": "2022-11-24",
     "category": "CHAPTER.18",
     "text": "영웅",
-    "comment": ["메티스", "방주테러"]
+    "comment": ["메티스", "방주 테러"]
   },
   "event-high-tech-toy": {
     "thumbnail": "images/event-high-tech-toy.webp",
@@ -237,7 +237,7 @@
     "release": "2022-12-08",
     "category": "PICKUP",
     "text": "앤 : 미라클 페어리",
-    "comment": ["리콜릴리즈"]
+    "comment": ["리콜:릴리즈"]
   },
   "pickup-neve": {
     "thumbnail": "images/nikke-neve.webp",
@@ -286,21 +286,21 @@
     "release": "2023-01-12",
     "category": "LIBERATION",
     "text": "길티",
-    "comment": ["리얼카인드니스"]
+    "comment": ["리얼 카인드니스"]
   },
   "liberation-sin": {
     "thumbnail": "images/nikke-sin.webp",
     "release": "2023-01-12",
     "category": "LIBERATION",
     "text": "신",
-    "comment": ["리얼카인드니스"]
+    "comment": ["리얼 카인드니스"]
   },
   "liberation-quency": {
     "thumbnail": "images/nikke-quency.webp",
     "release": "2023-01-12",
     "category": "LIBERATION",
     "text": "퀀시",
-    "comment": ["리얼카인드니스"]
+    "comment": ["리얼 카인드니스"]
   },
   "event-d-outsiders": {
     "thumbnail": "images/event-d-outsiders.webp",
@@ -335,14 +335,14 @@
     "release": "2023-02-02",
     "category": "PICKUP",
     "text": "소다",
-    "comment": ["메이드포유"]
+    "comment": ["메이드 포 유"]
   },
   "pickup-cocoa": {
     "thumbnail": "images/nikke-cocoa.webp",
     "release": "2023-02-02",
     "category": "PICKUP",
     "text": "코코아",
-    "comment": ["메이드포유"]
+    "comment": ["메이드 포 유"]
   },
   "event-bow-wow-paradise": {
     "thumbnail": "images/event-bow-wow-paradise.webp",
@@ -397,14 +397,14 @@
     "release": "2023-04-13",
     "category": "EVENT",
     "text": "L.T.K -LICENSE TO KILL-",
-    "comment": ["시지패러리스"]
+    "comment": ["시지 패러리스"]
   },
   "pickup-d": {
     "thumbnail": "images/nikke-d.webp",
     "release": "2023-04-13",
     "category": "PICKUP",
     "text": "D",
-    "comment": ["시지패러리스"]
+    "comment": ["시지 패러리스"]
   },
   "bond-diesel": {
     "thumbnail": "images/nikke-diesel.webp",
@@ -452,7 +452,7 @@
     "release": "2023-04-27",
     "category": "CHAPTER.22",
     "text": "침략",
-    "comment": ["방주테러"]
+    "comment": ["방주 테러"]
   },
   "event-bunny-x-777": {
     "thumbnail": "images/placeholder.webp",
@@ -476,7 +476,7 @@
     "comment": ["777"]
   },
   "event-queens-order": {
-    "thumbnail": "images/placeholder.webp",
+    "thumbnail": "images/event-queens-order.webp",
     "release": "2023-06-01",
     "category": "EVENT",
     "text": "QUEEN'S ORDER",
@@ -527,14 +527,14 @@
     "release": "2023-07-20",
     "category": "CHAPTER.23",
     "text": "감옥",
-    "comment": ["방주테러"]
+    "comment": ["방주 테러"]
   },
   "chapter-24": {
     "thumbnail": "images/chapter-24.webp",
     "release": "2023-07-20",
     "category": "CHAPTER.24",
     "text": "추방",
-    "comment": ["방주테러", "갓데스"]
+    "comment": ["방주 테러", "갓데스"]
   },
   "event-golden-ship": {
     "thumbnail": "images/placeholder.webp",
@@ -646,7 +646,7 @@
     "comment": ["갓데스", "랩칠리언"]
   },
   "event-red-ash": {
-    "thumbnail": "images/placeholder.webp",
+    "thumbnail": "images/event-red-ash.webp",
     "release": "2023-11-02",
     "category": "EVENT",
     "text": "RED ASH",
@@ -715,7 +715,7 @@
     "comment": ["리틀캐논"]
   },
   "event-new-year-new-sword": {
-    "thumbnail": "images/placeholder.webp",
+    "thumbnail": "images/event-new-year-new-sword.webp",
     "release": "2023-12-28",
     "category": "EVENT",
     "text": "NEW YEAR, NEW SWORD",
@@ -749,7 +749,7 @@
     "comment": ["해피주"]
   },
   "event-dirty-backyard": {
-    "thumbnail": "images/placeholder.webp",
+    "thumbnail": "images/event-dirty-backyard.webp",
     "release": "2024-01-25",
     "category": "EVENT",
     "text": "DIRTY BACKYARD",
@@ -798,10 +798,10 @@
     "comment": ["식스오", "방주동력원", "올드테일즈"]
   },
   "event-booms-day": {
-    "thumbnail": "images/placeholder.webp",
+    "thumbnail": "images/event-booms-day.webp",
     "release": "2024-02-22",
     "category": "EVENT",
-    "text": "BOOM'S DAY",
+    "text": "BOOMS DAY",
     "comment": ["방주동력원"]
   },
   "pickup-elegg": {
@@ -816,14 +816,14 @@
     "release": "2024-03-07",
     "category": "EVENT",
     "text": "KILL THE LORD",
-    "comment": ["시지패러리스"]
+    "comment": ["시지 패러리스"]
   },
   "pickup-d-killer-wife": {
     "thumbnail": "images/nikke-d-killer-wife.webp",
     "release": "2024-03-07",
     "category": "PICKUP",
     "text": "D : 킬러 와이프",
-    "comment": ["시지패러리스"]
+    "comment": ["시지 패러리스"]
   },
   "event-liars-end": {
     "thumbnail": "images/placeholder.webp",
@@ -880,10 +880,22 @@
     "text": "크라운",
     "comment": ["바이스리터"]
   },
+  "bond-crown": {
+    "thumbnail": "images/nikke-crown.webp",
+    "category": "BOND",
+    "text": "크라운",
+    "comment": ["바이스리터"]
+  },
   "pickup-kilo": {
     "thumbnail": "images/nikke-kilo.webp",
     "release": "2024-04-25",
     "category": "PICKUP",
+    "text": "킬로",
+    "comment": ["헤비그램"]
+  },
+  "bond-kilo": {
+    "thumbnail": "images/nikke-kilo.webp",
+    "category": "BOND",
     "text": "킬로",
     "comment": ["헤비그램"]
   },
@@ -1163,7 +1175,14 @@
     "thumbnail": "images/nikke-rapi-red-hood.webp",
     "release": "2024-12-26",
     "category": "PICKUP",
-    "text": "라피 : 레드 후드"
+    "text": "라피 : 레드 후드",
+    "comment": ["카운터스"]
+  },
+  "bond-rapi-red-hood": {
+    "thumbnail": "images/nikke-rapi-red-hood.webp",
+    "category": "BOND",
+    "text": "라피 : 레드 후드",
+    "comment": ["카운터스"]
   },
   "event-out-of-uniform": {
     "thumbnail": "images/placeholder.webp",
@@ -1305,6 +1324,12 @@
     "thumbnail": "images/nikke-mori.webp",
     "release": "2025-04-24",
     "category": "PICKUP",
+    "text": "모리",
+    "comment": ["인큐베이터"]
+  },
+  "bond-mori": {
+    "thumbnail": "images/nikke-mori.webp",
+    "category": "BOND",
     "text": "모리",
     "comment": ["인큐베이터"]
   },
@@ -1905,7 +1930,7 @@
     "thumbnail": "images/placeholder.webp",
     "release": "2026-10-29",
     "category": "EVENT",
-    "text": "MARIA-N",
+    "text": "MARIA-n",
     "comment": ["4.0주년", "마리안", "미니게임"]
   },
   "pickup-marian-queen": {
@@ -1921,6 +1946,13 @@
     "category": "BOND",
     "text": "마리안 : 퀸",
     "comment": ["마리안"]
+  },
+  "chapter-00-revisit": {
+    "thumbnail": "images/chapter-00.webp",
+    "release": "2026-10-29",
+    "category": "CHAPTER.00",
+    "text": "추락",
+    "comment": ["마리안", "유실물"]
   },
   "pickup-scarlet-goddeath": {
     "thumbnail": "images/nikke-scarlet-goddeath.webp",

@@ -1,4 +1,4 @@
-const QUEST_TAGS = new Set(["세르반", "미니게임", "카세트테이프"]);
+const QUEST_TAGS = new Set(["세르반", "미니게임", "카세트테이프", "유실물"]);
 
 // Side-quest/extra reminders highlighted on storyline view (hidden on releases view).
 // 랩칠리언 is a BlaBla side quest through Chapter 18, then a regular story tag after.
@@ -9,6 +9,10 @@ function isQuestTag(tag, item) {
     return m !== null && Number(m[1]) <= 18;
   }
   return false;
+}
+
+function isMilestoneTag(tag) {
+  return tag === "신년" || /^\d+(\.\d+)?주년$/.test(tag);
 }
 
 // 3-column lanes (releases view): EVENT | CHAPTER.xx | everything else.
@@ -79,12 +83,18 @@ function buildPane(item, lane, row, { showQuestTags }) {
   if (tags.length) {
     const commentEl = document.createElement("div");
     commentEl.className = "pane-comment";
-    for (const tag of tags) {
-      const tagEl = document.createElement("span");
-      tagEl.className = isQuestTag(tag, item) ? "pane-tag pane-tag--highlight" : "pane-tag";
-      tagEl.textContent = `#${tag}`;
-      commentEl.append(tagEl);
-    }
+      for (const tag of tags) {
+        const tagEl = document.createElement("span");
+        if (isQuestTag(tag, item)) {
+          tagEl.className = "pane-tag pane-tag--highlight";
+        } else if (isMilestoneTag(tag)) {
+          tagEl.className = "pane-tag pane-tag--milestone";
+        } else {
+          tagEl.className = "pane-tag";
+        }
+        tagEl.textContent = `#${tag}`;
+        commentEl.append(tagEl);
+      }
     meta.append(commentEl);
   }
 
@@ -109,20 +119,28 @@ function renderReleases(grid, items) {
 }
 
 // Each storyline row is [requiredId | null, recommendedId | null].
+// Cards span 2 half-row tracks so left/right columns interleave by half a card.
 function renderStoryline(grid, catalog, rows) {
   const fragment = document.createDocumentFragment();
-  let row = 0;
+  let col1End = 1;
+  let col2End = 1;
 
   for (const [reqId, recId] of rows) {
     const req = reqId ? catalog[reqId] : null;
     const rec = recId ? catalog[recId] : null;
     if (reqId && !req) console.warn(`Unknown catalog id in storyline.json: ${reqId}`);
     if (recId && !rec) console.warn(`Unknown catalog id in storyline.json: ${recId}`);
-    if (!req && !rec) continue;
 
-    ++row;
-    if (req) fragment.appendChild(buildPane(req, "required", row, { showQuestTags: true }));
-    if (rec) fragment.appendChild(buildPane(rec, "recommended", row, { showQuestTags: true }));
+    if (req) {
+      const r1 = Math.max(col1End, col2End - 1);
+      fragment.appendChild(buildPane(req, "required", r1, { showQuestTags: true }));
+      col1End = r1 + 2;
+    }
+    if (rec) {
+      const r2 = Math.max(col2End, col1End - 1);
+      fragment.appendChild(buildPane(rec, "recommended", r2, { showQuestTags: true }));
+      col2End = r2 + 2;
+    }
   }
 
   grid.replaceChildren(fragment);

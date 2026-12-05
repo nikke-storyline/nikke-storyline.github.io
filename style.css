@@ -7,9 +7,12 @@ body {
   container-type: inline-size;
 }
 
+body[data-view="storyline"] {
+  margin: 0;
+}
+
 .page-header {
   padding: 16px 16px 0;
-  max-width: 800px;
   text-align: center;
 }
 
@@ -46,21 +49,18 @@ body {
   font-family: sans-serif;
 }
 
-/* 1 or 2 columns (storyline): 2 need 2*260+10 = 530px; capped at 3*260+2*10 = 800px. */
+/* Always 2 equal columns filling full width: 10px | col1 | 10px | col2 | 10px. */
 body[data-view="storyline"] .grid {
-  max-width: 800px;
+  max-width: none;
+  padding: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Half-row tracks: 2*36px + 10px gap = 82px card height, 46px stagger offset. */
+  grid-auto-rows: minmax(36px, auto);
 }
 
-/* 530px + 2*16px padding */
-@container (min-width: 562px) {
-  body[data-view="storyline"] .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  body[data-view="storyline"] .pane { grid-row: var(--row); }
-  .pane--required    { grid-column: 1; }
-  .pane--recommended { grid-column: 2; }
-}
+body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
+.pane--required    { grid-column: 1; }
+.pane--recommended { grid-column: 2; }
 
 /* 800px + 2*16px padding */
 @container (min-width: 832px) {
@@ -179,6 +179,11 @@ body[data-view="storyline"] .grid {
 
 .pane-tag--highlight {
   color: #ffbe0b;
+  font-weight: 600;
+}
+
+.pane-tag--milestone {
+  color: #5cc8ff;
   font-weight: 600;
 }
 
