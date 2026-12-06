@@ -164,6 +164,7 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
   display: flex;
   flex-direction: column;
   align-self: stretch;
+  flex: 1;
   min-width: 0;
   padding: 6px 6px 6px 0;  /* line up with the thumbnail's top/bottom edges */
   gap: 2px;                /* spacing between lines */
@@ -213,7 +214,7 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
 }
 
 .pane-category {
-  font-size: 9pt;
+  font-size: 8pt;
   color: #fff;
   font-family: "Antonio", sans-serif;
   line-height: 1.4;
@@ -225,6 +226,36 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
   font-weight: 600;
   font-family: "Montserrat", sans-serif;
   line-height: 1.25;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.pane-text-track {
+  display: inline-flex;
+}
+
+.pane-text.is-overflowing {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 10px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 8px, #000 calc(100% - 10px), transparent 100%);
+}
+
+.pane-text.is-overflowing .pane-text-copy {
+  padding-right: var(--marquee-gap, 100%);
+}
+
+.pane-text.is-overflowing .pane-text-track {
+  animation: pane-marquee var(--marquee-dur, 4s) linear infinite;
+}
+
+@keyframes pane-marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pane-text.is-overflowing .pane-text-track {
+    animation: none;
+  }
 }
 
 /* Compact mobile sizing (e.g. iPhone 393px viewport with 2 columns side-by-side). */
@@ -257,17 +288,17 @@ body[data-view="storyline"] .pane { grid-row: var(--row) / span 2; }
   }
 
   .pane-category {
-    font-size: 7pt;
+    font-size: 6pt;
     line-height: 1.2;
   }
 
   .pane-text {
-    font-size: 8.5pt;
+    font-size: 9pt;
     line-height: 1.2;
   }
 
   .pane-comment {
-    font-size: 7.5px;
+    font-size: 7px;
     gap: 0 4px;
   }
 }

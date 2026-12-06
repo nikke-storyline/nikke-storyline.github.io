@@ -62,7 +62,13 @@ function buildPane(item, lane, row, { showExtras }) {
 
   const textEl = document.createElement("div");
   textEl.className = "pane-text";
-  textEl.textContent = item.text ?? "";
+  const textTrack = document.createElement("span");
+  textTrack.className = "pane-text-track";
+  const textCopy = document.createElement("span");
+  textCopy.className = "pane-text-copy";
+  textCopy.textContent = item.text ?? "";
+  textTrack.append(textCopy);
+  textEl.append(textTrack);
 
   meta.append(categoryEl, textEl);
 
@@ -107,6 +113,32 @@ function renderReleases(grid, items) {
   }
 
   grid.replaceChildren(fragment);
+  syncMarquees(grid);
+}
+
+// Continuous one-way left ticker only on titles that overflow their box.
+function syncMarquees(root = document) {
+  for (const textEl of root.querySelectorAll(".pane-text")) {
+    const track = textEl.firstElementChild;
+    const firstCopy = track?.firstElementChild;
+    if (!firstCopy) continue;
+
+    // Remove any previous clone before measuring natural single-copy width.
+    while (track.children.length > 1) track.lastElementChild.remove();
+    textEl.classList.remove("is-overflowing");
+
+    const singleWidth = firstCopy.scrollWidth;
+    const boxWidth = textEl.clientWidth;
+    if (singleWidth > boxWidth + 1) {
+      const clone = firstCopy.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      track.append(clone);
+      // Gap = full boxWidth so copy 2 enters the right edge only after copy 1 fully exits left.
+      textEl.style.setProperty("--marquee-gap", `${boxWidth}px`);
+      textEl.style.setProperty("--marquee-dur", `${((singleWidth + boxWidth) / 44).toFixed(2)}s`);
+      textEl.classList.add("is-overflowing");
+    }
+  }
 }
 
 // Flat list: "*id" = required (col 1), "id" = recommended (col 2), or { id, required, ...overrides }.
@@ -152,6 +184,7 @@ function renderStoryline(grid, catalog, entries) {
   }
 
   grid.replaceChildren(fragment);
+  syncMarquees(grid);
 }
 
 async function init() {
@@ -181,3 +214,5 @@ async function init() {
 }
 
 init();
+document.fonts?.ready.then(() => syncMarquees());
+window.addEventListener("resize", () => syncMarquees());
